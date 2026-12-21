@@ -7,7 +7,7 @@ An exploratory business analysis project focused on evaluating Wavecon Telecom's
 To understand the impact of the 5G launch on revenue, customer activity, ARPU and subscription trends, and identify opportunities for business improvement.
 
 ## Key Insights
--Overall revenue experienced a slight decline after the 5G launch.
+- Overall revenue experienced a slight decline after the 5G launch.
 - ARPU increased despite the decline in overall revenue.
 - Customer activity declined, while unsubscribed users increased.
 - Identified cities showing positive and negative revenue trends.
