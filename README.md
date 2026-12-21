@@ -25,6 +25,3 @@ To understand the impact of the 5G launch on revenue, customer activity, ARPU an
 
 ## Presentation
 See the uploaded presentation PDF report in this repository.
-
-## Project Type
-Business Intelligence | Data Analysis | Data Storytelling
